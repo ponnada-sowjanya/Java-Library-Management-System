@@ -1,0 +1,5 @@
+id,isbn,title,author,year,copies_total,copies_available
+1,978-1,Learn Java,You,2025,3,3
+2,978-2,Advanced Java,Someone,2023,2,2
+3,978-1,Learn Java,You,2025,3,3
+4,978-2,Advanced Java,Someone,2023,2,2
